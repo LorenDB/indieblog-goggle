@@ -3347,8 +3347,8 @@ $boost=3,site=krajzewicz.de
 $boost=3,site=amadeuspagel.com
 $boost=3,site=davepeck.org
 $boost=3,site=ciesie.com
-$boost=3,site=tynan.com
 $boost=3,site=amishbhadeshia.co.uk
+$boost=3,site=tynan.com
 $boost=3,site=diffxweyl.wordpress.com
 $boost=3,site=b3n.org
 $boost=3,site=tderflinger.com
@@ -3413,8 +3413,8 @@ $boost=3,site=blog.mohdshahrim.com
 $boost=3,site=kinoshita.eti.br
 $boost=3,site=blog.rmrubert.eu
 $boost=3,site=ebiester.com
-$boost=3,site=alesruzicka.eu
 $boost=3,site=etodd.io
+$boost=3,site=alesruzicka.eu
 $boost=3,site=phacks.dev
 $boost=3,site=trevo.rs
 $boost=3,site=blog.tracefunc.com
@@ -4449,8 +4449,8 @@ $boost=3,site=brendaisarebel.com
 $boost=3,site=ronaldsvilcins.com
 $boost=3,site=hidde.blog
 $boost=3,site=sethmlarson.dev
-/brandonmichaelhunter^$boost=2,site=dev.to
 $boost=3,site=thelonelyghost.com
+/brandonmichaelhunter^$boost=2,site=dev.to
 $boost=3,site=octocat.dev
 $boost=3,site=patdavid.net
 $boost=3,site=perceive.net
@@ -4462,8 +4462,8 @@ $boost=3,site=lenesaile.com
 $boost=3,site=myfanwytristram.com
 $boost=3,site=obsolete29.com
 $boost=3,site=kaiserkiwi.de
-$boost=3,site=offbeatbits.com
 $boost=3,site=jeremiahlee.com
+$boost=3,site=offbeatbits.com
 $boost=3,site=georgettetan.com
 $boost=3,site=blog.cyborch.com
 $boost=3,site=haukeluebbers.de
@@ -4545,8 +4545,8 @@ $boost=3,site=paulbrierley.xyz
 $boost=3,site=nikoheikkila.fi
 $boost=3,site=andywarburton.co.uk
 $boost=3,site=thornwolf.com
-$boost=3,site=bebna.de
 $boost=3,site=earth.org.uk
+$boost=3,site=bebna.de
 $boost=3,site=strangepotato.dev
 $boost=3,site=excited-pixels.com
 $boost=3,site=chrishubbs.com
@@ -4860,8 +4860,8 @@ $boost=3,site=ben-evans.com
 $boost=3,site=chrishannah.me
 $boost=3,site=blog.thenewoil.org
 $boost=3,site=languagelog.ldc.upenn.edu
-$boost=3,site=feministkilljoys.com
 $boost=3,site=observationalepidemiology.blogspot.com
+$boost=3,site=feministkilljoys.com
 $boost=3,site=nintil.com
 $boost=3,site=blog.nuclearsecrecy.com
 $boost=3,site=follow.it
@@ -4900,8 +4900,8 @@ $boost=3,site=darice.org
 $boost=3,site=grahamsisland.com
 $boost=3,site=blog.tobiasrevell.com
 $boost=3,site=velveteenrabbi.blogs.com
-$boost=3,site=oceanicwilderness.com
 $boost=3,site=hamneggs716.com
+$boost=3,site=oceanicwilderness.com
 $boost=3,site=lazybear.io
 $boost=3,site=campegg.com
 $boost=3,site=teachertomsblog.blogspot.com
@@ -4935,10 +4935,10 @@ $boost=3,site=summerhillstead.wordpress.com
 $boost=3,site=refarmer.ca
 $boost=3,site=inthewilderness.net
 $boost=3,site=goodoptics.wordpress.com
-$boost=3,site=colly.com
 $boost=3,site=thesphinxblog.com
-$boost=3,site=ruk.ca
+$boost=3,site=colly.com
 $boost=3,site=interconnected.org
+$boost=3,site=ruk.ca
 $boost=3,site=appellationbeer.com
 $boost=3,site=awhiskandaspoon.com
 $boost=3,site=widowbadass.com
@@ -5392,8 +5392,8 @@ $boost=3,site=jonathant.com
 $boost=3,site=johnwittenauer.net
 $boost=3,site=johnlarge.co.uk
 $boost=3,site=joelonsoftware.com
-$boost=3,site=jessesquires.com
 $boost=3,site=jimwestergren.com
+$boost=3,site=jessesquires.com
 $boost=3,site=jeremycherfas.net
 $boost=3,site=jefftk.com
 $boost=3,site=jeremiecoullon.com
@@ -5598,8 +5598,8 @@ $boost=3,site=ruslanspivak.com
 $boost=3,site=rusingh.com
 $boost=3,site=rubyyagi.com
 $boost=3,site=rosswintle.uk
-$boost=3,site=ronrivers.com
 $boost=3,site=rossta.net
+$boost=3,site=ronrivers.com
 $boost=3,site=rolandleth.com
 $boost=3,site=robkendal.co.uk
 $boost=3,site=robertovitillo.com
@@ -5641,8 +5641,8 @@ $boost=3,site=pketh.org
 $boost=3,site=piraces.dev
 $boost=3,site=philipwalton.com
 $boost=3,site=philippmuens.com
-$boost=3,site=pewpewthespells.com
 $boost=3,site=pfandrade.me
+$boost=3,site=pewpewthespells.com
 $boost=3,site=petr-mitrichev.blogspot.com
 $boost=3,site=petersteinberger.com
 $boost=3,site=peterme.net
@@ -5984,8 +5984,8 @@ $boost=3,site=desiatov.com
 $boost=3,site=defn.io
 $boost=3,site=deanhume.com
 $boost=3,site=deadvoles.wordpress.com
-$boost=3,site=ddanilov.me
 $boost=3,site=dcordero.me
+$boost=3,site=ddanilov.me
 $boost=3,site=davidwalsh.name
 $boost=3,site=darn.es
 $boost=3,site=davidakennedy.com
@@ -5993,8 +5993,8 @@ $boost=3,site=daverupert.com
 $boost=3,site=davefernig.com
 $boost=3,site=daveceddia.com
 $boost=3,site=dave.cheney.net
-$boost=3,site=surma.dev
 $boost=3,site=datagubbe.se
+$boost=3,site=surma.dev
 $boost=3,site=darrenhickling.com
 $boost=3,site=darrendevitt.com
 $boost=3,site=daringsnowball.net
@@ -6025,8 +6025,8 @@ $boost=3,site=codersteve.dev
 $boost=3,site=codersblock.com
 $boost=3,site=codefol.io
 $boost=3,site=codeblog.jonskeet.uk
-$boost=3,site=code.dblock.org
 $boost=3,site=code.sgo.to
+$boost=3,site=code.dblock.org
 $boost=3,site=upchuck.us
 $boost=3,site=christianheilmann.com
 $boost=3,site=chrislt.art
@@ -6592,8 +6592,8 @@ $boost=3,site=philna.sh
 $boost=3,site=peterthaleikis.com
 $boost=3,site=peterpoliwoda.me
 $boost=3,site=pawelgrzybek.com
-$boost=3,site=p83.nl
 $boost=3,site=paulstamatiou.com
+$boost=3,site=p83.nl
 $boost=3,site=omarish.com
 $boost=3,site=notebook.aboutdavid.me
 $boost=3,site=notiz.blog
@@ -6606,8 +6606,8 @@ $boost=3,site=midu.dev
 $boost=3,site=mehmetkose.com.tr
 $boost=3,site=matthiasott.com
 $boost=3,site=matthewshields.co.uk
-$boost=3,site=mahmoudashraf.dev
 $boost=3,site=martinschneider.me
+$boost=3,site=mahmoudashraf.dev
 $boost=3,site=mademistakes.com
 $boost=3,site=lowmess.com
 $boost=3,site=lynnandtonic.com
@@ -6615,8 +6615,8 @@ $boost=3,site=lukeb.co.uk
 $boost=3,site=loige.co
 $boost=3,site=letra.studio
 $boost=3,site=leslie.dev
-$boost=3,site=kilianvalkhof.com
 $boost=3,site=kwon.nyc
+$boost=3,site=kilianvalkhof.com
 $boost=3,site=kevq.uk
 $boost=3,site=jonleverrier.com
 $boost=3,site=john.colagioia.net
